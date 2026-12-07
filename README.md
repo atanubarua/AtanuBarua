@@ -4,8 +4,6 @@
 
 Five years building production web applications, most of them backend-first. I'm drawn to the problems where being almost right is the same as being wrong — payment flows, ledgers, booking races, anything where two people hitting the same button in the same millisecond has to end well. The frontend is where I make that work feel obvious to the person using it.
 
-Open to EU roles and relocation.
-
 ---
 
 ### Currently building
