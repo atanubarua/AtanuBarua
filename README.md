@@ -11,7 +11,7 @@ Nearly six years building production web applications end to end: Laravel APIs a
 
 | Project | What it is |
 |---|---|
-| **[tuition-media](https://github.com/atanubarua/tuition-media)** | A tuition marketplace for Bangladesh — three role-based portals on Laravel 13 + React 19 + TypeScript. SQL-side feed ranking with tunable weights, an explainable applicant scorer that returns a per-factor breakdown, phone-number auth normalised across every local format, bilingual English/বাংলা, commission lifecycle tracking, web push, PWA. CI runs Pint, ESLint, Prettier and Pest across a PHP 8.3/8.4 matrix. |
+| **[tuition-media](https://github.com/atanubarua/tuition-media)** | A tuition marketplace for Bangladesh — three role-based portals on Laravel 13 + React 19 + TypeScript. SQL-side feed ranking with tunable weights, an explainable applicant scorer that returns a per-factor breakdown, phone-number auth normalised across every local format, bilingual English/বাংলা, commission lifecycle tracking, web push, PWA. An AI assistant on the Gemini API: a streamed chat that finds tutors with RAG (SQL filters, then embedding similarity — a relevant tutor in the top 3 for 93% of test queries vs 13% before) and turns a one-line request into a tuition post through function calling. CI runs Pint, ESLint, Prettier and Pest across a PHP 8.3/8.4 matrix. |
 | **[hotel-booking](https://github.com/atanubarua/hotel-booking)** | Multi-role booking platform on Laravel 12 + React 19. Stripe payments through a custom gateway, pessimistic locking to kill double-booking races, idempotent webhook processing, and a dynamic pricing engine with stackable date and day-of-week rules. |
 | **[ServiceHub](https://github.com/atanubarua/ServiceHub)** | Multi-role REST API connecting service vendors with customers. Passport OAuth2, role-based access control, and an event-driven queued notification pipeline covering the vendor approval lifecycle. |
 
@@ -25,6 +25,7 @@ Nearly six years building production web applications end to end: Laravel APIs a
 | **Frontend** | React · Vue · Inertia.js · TypeScript · Tailwind |
 | **Data** | MySQL · PostgreSQL · Redis |
 | **Infra** | Docker · GitHub Actions |
+| **AI** | Gemini API · function calling · embeddings / RAG · streaming (SSE) · LLM evals |
 
 ---
 
