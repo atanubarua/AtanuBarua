@@ -28,10 +28,10 @@ It's a deliberate study rather than a product: money correctness, ordering, idem
 
 | | |
 |---|---|
-| **Backend** | PHP 8 · Laravel · NestJS · TypeScript · REST APIs · OAuth2 |
+| **Backend** | PHP 8 · Laravel · TypeScript · REST APIs · OAuth2 |
 | **Frontend** | React · Vue · Inertia.js · TypeScript · Tailwind |
-| **Data** | MySQL · PostgreSQL · Redis · Kafka |
-| **Infra** | Docker · Nginx · Traefik · GitHub Actions · self-hosted VPS |
+| **Data** | MySQL · PostgreSQL · Redis |
+| **Infra** | Docker · GitHub Actions |
 
 ---
 
