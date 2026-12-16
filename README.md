@@ -2,7 +2,7 @@
 
 **Senior full-stack engineer · Laravel & TypeScript · Chittagong, Bangladesh**
 
-Five years building production web applications, most of them backend-first. I'm drawn to the problems where being almost right is the same as being wrong — payment flows, ledgers, booking races, anything where two people hitting the same button in the same millisecond has to end well. The frontend is where I make that work feel obvious to the person using it.
+Nearly six years building production web applications end to end: Laravel APIs and data models on the backend, React and TypeScript interfaces on the frontend. I'm drawn to the problems where being almost right is the same as being wrong — payment flows, ledgers, booking races, anything where two people hitting the same button in the same millisecond has to end well — and to interfaces that make that complexity feel simple to the person using it.
 
 ---
 
