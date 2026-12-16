@@ -6,13 +6,6 @@ Five years building production web applications, most of them backend-first. I'm
 
 ---
 
-### Currently building
-
-**[digital-wallet](https://github.com/atanubarua/digital-wallet)** — a distributed mobile financial service platform, modelled on bKash. Event-driven microservices, a double-entry ledger, transactional outbox, CQRS read models, and sagas for cross-service consistency. Every significant decision is written up as an ADR explaining what I considered and what I traded away.
-
-It's a deliberate study rather than a product: money correctness, ordering, idempotency, and bounded failure handling, built end to end so I understand the patterns instead of just recognising them.
-
----
 
 ### Selected work
 
