@@ -1,8 +1,8 @@
 # Atanu Barua
 
-**Senior full-stack engineer · Laravel & TypeScript · Chittagong, Bangladesh**
+**Full-Stack Engineer · Laravel & TypeScript · Chittagong, Bangladesh**
 
-Nearly six years building production web applications end to end: Laravel APIs and data models on the backend, React and TypeScript interfaces on the frontend. I'm drawn to the problems where being almost right is the same as being wrong — payment flows, ledgers, booking races, anything where two people hitting the same button in the same millisecond has to end well — and to interfaces that make that complexity feel simple to the person using it.
+Nearly five years building production web applications end to end: Laravel APIs and data models on the backend, React and TypeScript interfaces on the frontend. I'm drawn to the problems where being almost right is the same as being wrong — payment flows, ledgers, booking races, anything where two people hitting the same button in the same millisecond has to end well — and to interfaces that make that complexity feel simple to the person using it.
 
 ---
 
@@ -31,7 +31,9 @@ Nearly six years building production web applications end to end: Laravel APIs a
 
 ### Background
 
-Before this I worked on payment gateway integrations for Turkish PSPs, fintech reconciliation, and cash-on-delivery fraud screening — which is where the interest in ledgers and correctness came from. BSc in Computer Science & Engineering, Premier University Chittagong.
+I currently work in edtech at PEN Global, building a multi-portal student-recruitment platform: application workflows, role-based data access, reporting, and security and performance work across five portals.
+
+Before this I worked on payment gateway integrations for Turkish PSPs and fintech reconciliation — which is where the interest in ledgers and correctness came from. BSc in Computer Science & Engineering, Premier University Chittagong.
 
 ---
 
